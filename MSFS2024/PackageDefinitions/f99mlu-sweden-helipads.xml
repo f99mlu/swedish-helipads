@@ -26,7 +26,7 @@
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
 			<AssetDir>PackageSources\scenery\</AssetDir>
-			<OutputDir>scenery\</OutputDir>
+			<OutputDir>scenery\world\scenery\</OutputDir>
 		</AssetGroup>
 		<AssetGroup Name="modellib">
 			<Type Version="1">ModelLib</Type>
@@ -34,7 +34,7 @@
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
 			<AssetDir>PackageSources\f99mlu-sweden-helipads-modelLib\</AssetDir>
-			<OutputDir>scenery\</OutputDir>
+			<OutputDir>scenery\f99mlu-sweden-helipads\scenery\</OutputDir>
 		</AssetGroup>
 	</AssetGroups>
 </AssetPackage>
