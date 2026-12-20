@@ -3069,5 +3069,19 @@
 		<PaintedElements/>
 		<ApronEdgeLights/>
 	</Airport>
+	<Airport groupIndex="416" groupID="3" groupGenerated="FALSE" region="Jämtland" country="Sweden" state="Jämtland" city="Östersund" name="Helikopterplatta Åre Östersund Airport" ident="ESNZ" lat="63.19441700000000" lon="14.48680600000000" alt="392.96231911610812" magvar="0.000000" trafficScalar="1.000000" airportTestRadius="2000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE" starAirport="TRUE" groundMergingTransfertBright="7.000000" groundMergingTransfertDark="7.000000">
+		<TaxiwayParking parentGroupID="3" groupIndex="4" index="0" type="RAMP_GA_SMALL" lat="63.19530805233998" lon="14.485134512847335" heading="41.656273" radius="4.000000" name="PARKING" number="1" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" numberBiasX="0.000000" numberBiasZ="0.000000" numberHeading="0.000000"/>
+		<TaxiwayParking parentGroupID="3" groupIndex="5" index="1" type="RAMP_GA_SMALL" lat="63.19513060854068" lon="14.4856666975728" heading="41.656273" radius="4.000000" name="PARKING" number="2" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" numberBiasX="0.000000" numberBiasZ="0.000000" numberHeading="0.000000"/>
+		<TaxiwayParking parentGroupID="3" groupIndex="6" index="2" type="RAMP_GA_SMALL" lat="63.1948564184249" lon="14.486192541752958" heading="41.656273" radius="4.000000" name="PARKING" number="3" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" numberBiasX="0.000000" numberBiasZ="0.000000" numberHeading="0.000000"/>
+		<Helipad parentGroupID="3" groupIndex="1" type="H" lat="63.19530805233998" lon="14.485134512847335" alt="392.96231911610812" heading="41.656273" length="8.638041" width="8.638041" surface="CONCRETE" closed="FALSE" transparent="FALSE"/>
+		<Start type="HELIPAD" number="1" designator="NONE" lat="63.19530805233998" lon="14.485134512847335" alt="392.96231911610812" heading="41.656273"/>
+		<Helipad parentGroupID="3" groupIndex="2" type="H" lat="63.19513060854068" lon="14.4856666975728" alt="392.96231911610812" heading="41.656273" length="8.638041" width="8.638041" surface="CONCRETE" closed="FALSE" transparent="FALSE"/>
+		<Start type="HELIPAD" number="2" designator="NONE" lat="63.19513060854068" lon="14.4856666975728" alt="392.96231911610812" heading="41.656273"/>
+		<Helipad parentGroupID="3" groupIndex="3" type="H" lat="63.1948564184249" lon="14.486192541752958" alt="392.96231911610812" heading="41.656273" length="8.638041" width="8.638041" surface="CONCRETE" closed="FALSE" transparent="FALSE"/>
+		<Start type="HELIPAD" number="3" designator="NONE" lat="63.1948564184249" lon="14.486192541752958" alt="392.96231911610812" heading="41.656273"/>
+		<Aprons/>
+		<PaintedElements/>
+		<ApronEdgeLights/>
+	</Airport>
 </FSData>
 
